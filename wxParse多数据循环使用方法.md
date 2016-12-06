@@ -5,12 +5,13 @@
 ## 方法介绍
 ```
 /**
-* WxParse.wxParseTemArray(bindNameReg,total,that)
-* 1.bindNameReg为循环的共同体 如绑定为reply1，reply2...则bindNameReg = 'reply'
-* 2.total为reply的个数
+* WxParse.wxParseTemArray(temArrayName,bindNameReg,total,that)
+* 1.temArrayName: 为你调用时的数组名称
+* 3.bindNameReg为循环的共同体 如绑定为reply1，reply2...则bindNameReg = 'reply'
+* 3.total为reply的个数
 */
 var that = this;
-WxParse.wxParseTemArray('reply', replyArr.length, that)
+WxParse.wxParseTemArray("replyTemArray",'reply', replyArr.length, that)
 ```
 
 ## 使用方式
@@ -59,7 +60,7 @@ var replyHtml0 = `<div style="margin-top:10px;height:50px;">
     for (let i = 0; i < replyArr.length; i++) {
       WxParse.wxParse('reply' + i, 'html', replyArr[i], that);
       if (i === replyArr.length - 1) {
-        WxParse.wxParseTemArray('reply', replyArr.length, that)
+        WxParse.wxParseTemArray("replyTemArray",'reply', replyArr.length, that)
       }
     }
 ```
@@ -67,7 +68,7 @@ var replyHtml0 = `<div style="margin-top:10px;height:50px;">
 * 模版使用
 
 ```
-<block wx:for="{{wxParseTemArray}}" wx:key="">
+   <block wx:for="{{replyTemArray}}" wx:key="">
         回复{{index}}:<template is="wxParse" data="{{wxParseData:item}}"/>
     </block>
 ```
