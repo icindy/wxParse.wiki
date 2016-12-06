@@ -1,6 +1,6 @@
 Welcome to the wxParse wiki!
-<p align="center"><a href="https://github.com/icindy/wxParse" target="_blank"><img src="screenshoot/wxParse_logo.jpg"></a></p>
-<p align="center"><a href="https://github.com/icindy/wxParse" target="_blank"><img src="screenshoot/weappmsg_qr.jpg"></a></p>
+<p align="center"><a href="https://github.com/icindy/wxParse" target="_blank"><img src="https://github.com/icindy/wxParse/raw/alpha/screenshoot/wxParse_logo.jpg"></a></p>
+<p align="center"><a href="https://github.com/icindy/wxParse" target="_blank"><img src="https://github.com/icindy/wxParse/raw/alpha/screenshoot/weappmsg_qr.jpg"></a></p>
 <h1 align="center" style="margin-bottom: 20px;">wxParse-微信小程序富文本解析组件</h1>
 
 ## wxParse-微信小程序富文本解析组件
